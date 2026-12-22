@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.claude/
+pip_install.log
+*.pt

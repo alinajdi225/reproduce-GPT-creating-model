@@ -1,0 +1,244 @@
+﻿GPU: NVIDIA GeForce RTX 3060 Laptop GPU (6.4 GB)
+
+===== sweep: heads =====
+device=cuda | layers=4 heads=1 embd=128 head_dim=128 | params=0.80M
+step     0 | train 4.2066 | val 4.2066 | 3.8s
+step   500 | train 2.1800 | val 2.2166 | 32.5s
+step  1000 | train 1.8961 | val 2.0074 | 54.1s
+step  1500 | train 1.7528 | val 1.9122 | 76.0s
+step  2000 | train 1.6940 | val 1.8558 | 97.2s
+
+--- sample ---
+
+And mut bening the sing soo; your wil.
+
+FLARE:
+That bey thy did findes and and a morn
+The kneusg for father wifend and with of fater
+That my firsh-speeive, for accemelan,
+Hope shall suin to thy fall t
+--------------
+device=cuda | layers=4 heads=2 embd=128 head_dim=64 | params=0.80M
+step     0 | train 4.2065 | val 4.2065 | 1.8s
+step   500 | train 2.1675 | val 2.2057 | 25.3s
+step  1000 | train 1.8677 | val 1.9757 | 47.6s
+step  1500 | train 1.7224 | val 1.8800 | 71.4s
+step  2000 | train 1.6658 | val 1.8288 | 95.3s
+
+--- sample ---
+
+Thost liegnal not or tybears of the knows bidght.
+
+PELIZABETH:
+
+Ay, for you proold rest knows from come good.
+
+KING RICHARD II:
+What, a swere of With sleesset be from heart; and one was you hight,
+Tho
+--------------
+device=cuda | layers=4 heads=4 embd=128 head_dim=32 | params=0.80M
+step     0 | train 4.2064 | val 4.2064 | 1.4s
+step   500 | train 2.1560 | val 2.1969 | 24.7s
+step  1000 | train 1.8487 | val 1.9576 | 47.6s
+step  1500 | train 1.6999 | val 1.8599 | 71.1s
+step  2000 | train 1.6452 | val 1.8129 | 93.8s
+
+--- sample ---
+
+
+CALUS:
+My more not him pult and my limp,
+You the first of your braur with will a
+Must this juistion, the beforearss to dear never
+Mother to be the our good one both of your theres;
+Or be mine stake t
+--------------
+device=cuda | layers=4 heads=8 embd=128 head_dim=16 | params=0.80M
+step     0 | train 4.2064 | val 4.2064 | 1.5s
+step   500 | train 2.1405 | val 2.1793 | 26.1s
+step  1000 | train 1.8376 | val 1.9558 | 52.9s
+step  1500 | train 1.6866 | val 1.8538 | 80.1s
+step  2000 | train 1.6303 | val 1.8040 | 108.5s
+
+--- sample ---
+
+First the see ast the duke, but sees thee duke' butt?
+
+LUCIO:
+Have is hear come to my grange, and the let
+Suxetal wee Will the wind to wither with now be the
+Sir. Hargainst, so more stornes.
+
+LADY BON
+--------------
+device=cuda | layers=4 heads=16 embd=128 head_dim=8 | params=0.80M
+step     0 | train 4.2065 | val 4.2065 | 1.7s
+step   500 | train 2.1451 | val 2.1825 | 25.8s
+step  1000 | train 1.8365 | val 1.9632 | 52.5s
+step  1500 | train 1.6906 | val 1.8584 | 81.2s
+step  2000 | train 1.6334 | val 1.8103 | 109.7s
+
+--- sample ---
+
+Condic of him srown undess, soidled, sir,
+The suble prose lover this fallouning controws my housand
+are slay to fracous greal the is in of the sovence
+That the pressece to of the deaudy arny with hend
+--------------
+
+===== sweep: layers =====
+device=cuda | layers=1 heads=4 embd=128 head_dim=32 | params=0.21M
+step     0 | train 4.2000 | val 4.1968 | 0.9s
+step   500 | train 2.2247 | val 2.2671 | 14.2s
+step  1000 | train 1.9505 | val 2.0486 | 30.8s
+step  1500 | train 1.8311 | val 1.9698 | 42.5s
+step  2000 | train 1.7927 | val 1.9460 | 54.4s
+
+--- sample ---
+
+
+to godd? what me of artury they beds
+As demas with new: make seall'd you sall with the majen
+Which may dest is the be not like are nobling and the an the
+anst all this teat myst. Held ever, in a the 
+--------------
+device=cuda | layers=2 heads=4 embd=128 head_dim=32 | params=0.41M
+step     0 | train 4.1856 | val 4.1840 | 1.1s
+step   500 | train 2.2274 | val 2.2657 | 17.5s
+step  1000 | train 1.9124 | val 2.0226 | 34.6s
+step  1500 | train 1.7800 | val 1.9119 | 51.1s
+step  2000 | train 1.7319 | val 1.8782 | 67.0s
+
+--- sample ---
+
+And mut bening the sing sword,
+In wilt to the him himsy thy didrieht.
+
+QUEEN ELIZAPET:
+I mettter for father where take with oner thes nore,
+Which I prove thou a carmeland some shall Well not fail of t
+--------------
+device=cuda | layers=4 heads=4 embd=128 head_dim=32 | params=0.80M
+step     0 | train 4.2064 | val 4.2064 | 3.4s
+step   500 | train 2.1560 | val 2.1969 | 29.4s
+step  1000 | train 1.8487 | val 1.9576 | 53.5s
+step  1500 | train 1.6999 | val 1.8599 | 77.7s
+step  2000 | train 1.6452 | val 1.8129 | 101.7s
+
+--- sample ---
+
+
+CALUS:
+My more not him pult and my limp,
+You the first of your braur with will a
+Must this juistion, the beforearss to dear never
+Mother to be the our good one both of your theres;
+Or be mine stake t
+--------------
+device=cuda | layers=6 heads=4 embd=128 head_dim=32 | params=1.20M
+step     0 | train 4.2017 | val 4.1992 | 2.4s
+step   500 | train 2.1306 | val 2.1542 | 36.0s
+step  1000 | train 1.7936 | val 1.9127 | 70.0s
+step  1500 | train 1.6503 | val 1.8058 | 104.0s
+step  2000 | train 1.5802 | val 1.7542 | 137.3s
+
+--- sample ---
+
+If red and that dark a stay franched of the didnom.
+
+ISALLA:
+Goblet have all holyal be not this with he enemance.
+
+QUEN ELIZABETH:
+Why, sir, me come undeging the bear the bewing love of madamen
+Of thi
+--------------
+device=cuda | layers=8 heads=4 embd=128 head_dim=32 | params=1.59M
+step     0 | train 4.2225 | val 4.2171 | 2.8s
+step   500 | train 2.0911 | val 2.1336 | 45.9s
+step  1000 | train 1.7723 | val 1.9078 | 89.9s
+step  1500 | train 1.6249 | val 1.7934 | 134.2s
+step  2000 | train 1.5529 | val 1.7467 | 178.0s
+
+--- sample ---
+
+So Go go the say Mastion, and we the hast
+Lourd hone, as my gracent all this was all tearn;
+What I well safe my hunband be shall say with
+me this him be not vanger a comphy twranat bow;
+And not his mu
+--------------
+
+===== sweep: embd =====
+device=cuda | layers=4 heads=4 embd=64 head_dim=16 | params=0.20M
+step     0 | train 4.1795 | val 4.1801 | 1.6s
+step   500 | train 2.3728 | val 2.3739 | 26.4s
+step  1000 | train 2.1671 | val 2.1942 | 50.7s
+step  1500 | train 2.0409 | val 2.0914 | 76.0s
+step  2000 | train 1.9898 | val 2.0550 | 101.7s
+
+--- sample ---
+
+To to plot thener looow ny my an soudreds:
+Thach you to hou the wite:
+I'll me ide thim, the o have and bso spaeke
+Thim of loget to on well sth.
+
+
+RKING RICHARD II:
+What' breht thos a to with kis ruche
+--------------
+device=cuda | layers=4 heads=4 embd=128 head_dim=32 | params=0.80M
+step     0 | train 4.2064 | val 4.2064 | 1.7s
+step   500 | train 2.1560 | val 2.1969 | 25.6s
+step  1000 | train 1.8487 | val 1.9576 | 50.1s
+step  1500 | train 1.6999 | val 1.8599 | 75.1s
+step  2000 | train 1.6452 | val 1.8129 | 100.3s
+
+--- sample ---
+
+
+CALUS:
+My more not him pult and my limp,
+You the first of your braur with will a
+Must this juistion, the beforearss to dear never
+Mother to be the our good one both of your theres;
+Or be mine stake t
+--------------
+device=cuda | layers=4 heads=4 embd=256 head_dim=64 | params=3.18M
+step     0 | train 4.2445 | val 4.2421 | 1.6s
+step   500 | train 1.8181 | val 1.9512 | 26.6s
+step  1000 | train 1.5284 | val 1.7052 | 52.0s
+step  1500 | train 1.4079 | val 1.6114 | 76.0s
+step  2000 | train 1.3615 | val 1.5664 | 102.1s
+
+--- sample ---
+
+Do marry! had leave your nost ways be the breath.
+
+MOPSA:
+Tell these your great while dear here?
+
+Second Lord:
+That should I true the I now right in a man off,
+I must not ever from death.
+Something da
+--------------
+
+     sweep |    n_layer |     n_head |     n_embd |   params_M | train_loss |   val_loss |     time_s
+     heads |          4 |          1 |        128 |      0.802 |      1.694 |      1.856 |     97.205
+     heads |          4 |          2 |        128 |      0.802 |      1.666 |      1.829 |     95.304
+     heads |          4 |          4 |        128 |      0.802 |      1.645 |      1.813 |     93.814
+     heads |          4 |          8 |        128 |      0.802 |      1.630 |      1.804 |    108.453
+     heads |          4 |         16 |        128 |      0.802 |      1.633 |      1.810 |    109.696
+    layers |          1 |          4 |        128 |      0.207 |      1.793 |      1.946 |     54.443
+    layers |          2 |          4 |        128 |      0.405 |      1.732 |      1.878 |     66.975
+    layers |          4 |          4 |        128 |      0.802 |      1.645 |      1.813 |    101.724
+    layers |          6 |          4 |        128 |      1.198 |      1.580 |      1.754 |    137.268
+    layers |          8 |          4 |        128 |      1.595 |      1.553 |      1.747 |    177.952
+      embd |          4 |          4 |         64 |      0.204 |      1.990 |      2.055 |    101.681
+      embd |          4 |          4 |        128 |      0.802 |      1.645 |      1.813 |    100.289
+      embd |          4 |          4 |        256 |      3.176 |      1.362 |      1.566 |    102.122
+
+Saved results.csv
